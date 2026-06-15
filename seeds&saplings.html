@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seeds & Saplings - Agro Products</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+header {
+    background-color: #4CAF50;
+    color: white;
+    text-align: center;
+    padding: 2rem;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5rem;
+}
+
+header p {
+    font-size: 1.2rem;
+    margin: 0.5rem 0 0;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1rem;
+    padding: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.product-card {
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    text-align: center;
+    transition: transform 0.2s;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+}
+
+.product-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.product-card h2 {
+    margin: 1rem 0 0.5rem;
+    color: #4CAF50;
+}
+
+.product-card p {
+    padding: 0 1rem;
+    margin-bottom: 1rem;
+}
+
+button {
+    padding: 0.75rem 1.5rem;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1rem;
+    margin-bottom: 1rem;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #45a049;
+}
+
+footer {
+    text-align: center;
+    padding: 1rem;
+    background-color: #333;
+    color: white;
+    margin-top: 2rem;
+}
+</style>
+    <header>
+        <h1>Seeds & Saplings</h1>
+        <p>High-quality seeds and saplings for healthy, productive farming.</p>
+    </header>
+    <main>
+        <div class="products">
+            <div class="product-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSr2scf7oNYWbIuvihAfzvVQgVvXv5vyAFo5g&s" alt="Tomato Seeds">
+                <h2>Tomato Seeds</h2>
+                <p>Organic tomato seeds for juicy, home-grown tomatoes. ₹ 370 per packet.</p>
+                <form action="cart_add.php" method="POST">
+<input type="hidden" name="product_name" value="Tomato Seeds">
+<input type="hidden" name="price" value="370">
+<button type="submit">Add to Cart</button>
+</form>
+            </div>
+            <div class="product-card">
+                <img src="https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSvRIF2tnbbKSmQ2OOnwE2X4CsngD_48xM5P9b8kTiOeEaCIBiY" alt="Apple Sapling">
+                <h2>Apple Sapling</h2>
+                <p>Healthy apple tree saplings, ready for planting. ₹ 200 each.</p>
+               <form action="cart_add.php" method="POST">
+<input type="hidden" name="product_name" value="Apple Sapling">
+<input type="hidden" name="price" value="200">
+<button type="submit">Add to Cart</button>
+</form>
+            </div>
+            <div class="product-card">
+                <img src="https://plantorbit.com/cdn/shop/files/image_q-7_206e6343-f2c6-4ce8-a750-5bd243610af6.webp?v=1712523401" alt="Carrot Seeds">
+                <h2>Carrot Seeds</h2>
+                <p>Fast-growing carrot seeds for nutritious harvests. ₹ 755 per packet.</p>
+                <form action="cart_add.php" method="POST">
+<input type="hidden" name="product_name" value="Carrot Seeds">
+<input type="hidden" name="price" value="755">
+<button type="submit">Add to Cart</button>
+</form>
+            </div>
+            <div class="product-card">
+                <img src="https://m.media-amazon.com/images/I/91wGuaoeZ+L._AC_UF350,350_QL80_.jpg" alt="Orange Sapling">
+                <h2>Orange Sapling</h2>
+                <p>Vibrant orange tree saplings for citrus production. ₹ 400 each.</p>
+                <form action="cart_add.php" method="POST">
+<input type="hidden" name="product_name" value="Orange Sapling">
+<input type="hidden" name="price" value="400">
+<button type="submit">Add to Cart</button>
+</form>
+            </div>
+            <div class="product-card">
+                <img src="https://organicbazar.net/cdn/shop/files/lettuce_Iceburg_seeds_organic_bazar_seeds_organic_bazar_vegetable_seeds.jpg?v=1755091333" alt="Lettuce Seeds">
+                <h2>Lettuce Seeds</h2>
+                <p>Crisp lettuce seeds for fresh salads. ₹ 150 per packet.</p>
+               <form action="cart_add.php" method="POST">
+<input type="hidden" name="product_name" value="Lettuce Seeds">
+<input type="hidden" name="price" value="150">
+<button type="submit">Add to Cart</button>
+</form>
+            </div>
+            <div class="product-card">
+                <img src="https://i.ebayimg.com/images/g/8i8AAOSwV99iyYT0/s-l1200.png" alt="Grape Sapling">
+                <h2>Grape Sapling</h2>
+                <p>Premium grape vine saplings for vineyards. ₹ 300 each.</p>
+                 <form action="cart_add.php" method="POST">
+<input type="hidden" name="product_name" value="Grape Sapling">
+<input type="hidden" name="price" value="300">
+<button type="submit">Add to Cart</button>
+</form>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <p>&copy; 2023 Agro Products. All rights reserved.</p>
+    </footer>
+</body>
+</html>

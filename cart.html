@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Agrokart cart</title>
+
+<style>
+body {
+    font-family: Arial;
+    background: #f1f8e9;
+    margin: 0;
+}
+
+header {
+    background: #2e7d32;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+.container {
+    padding: 20px;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 15px;
+}
+
+.card {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+button {
+    background: green;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background: darkgreen;
+}
+
+.cart, .payment, .receipt {
+    background: white;
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.hidden {
+    display: none;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+<h1>🌾 Agrokart</h1>
+</header>
+
+<div class="container">
+
+<h2>Products</h2>
+<div class="products">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1607305387299-a3d9611cd469" alt="Tomatoes">
+<h3>Tomatoes</h3>
+<p>₹90</p>
+<button onclick="addToCart('Tomatoes', 90)">Add</button>
+</div>
+
+<div class="card">
+<img src="https://eos.com/wp-content/uploads/2023/11/components-of-different-types-of-fertilizers.jpg" alt="Fertilizers">
+<h3>Fertilizers</h3>
+<p>₹1500</p>
+<button onclick="addToCart('Fertilizers', 1500)">Add</button>
+</div>
+
+<div class="card">
+<img src="https://th.bing.com/th/id/OIP.sYuSh022NP0UIDKQTDqhqQHaEK?w=333&h=187&c=7&r=0&o=5&pid=1.7" alt="Tools">
+<h3>Farming Tools</h3>
+<p>₹10000</p>
+<button onclick="addToCart('Tool Kit', 10000)">Add</button>
+</div>
+
+<div class="card">
+<img src="https://cdn1.byjus.com/wp-content/uploads/2019/09/Sowing-of-Seeds.jpg" alt="Seeds">
+<h3>Seeds</h3>
+<p>₹450</p>
+<button onclick="addToCart('Seeds', 450)">Add</button>
+</div>
+
+<div class="card">
+<img src="https://5.imimg.com/data5/SELLER/Default/2020/12/CE/LF/SH/46453324/plants-500x500.jpg" alt="Sapling">
+<h3>Sapling</h3>
+<p>₹800</p>
+<button onclick="addToCart('Sapling', 800)">Add</button>
+</div>
+
+</div>
+
+<!-- CART -->
+<div class="cart">
+<h2>🛒 Cart</h2>
+<ul id="cartItems"></ul>
+<h3>Total: ₹<span id="total">0</span></h3>
+<button onclick="showPayment()">Proceed to Payment</button>
+</div>
+
+<!-- PAYMENT -->
+<div class="payment hidden" id="paymentSection">
+<h2>💳 Payment</h2>
+
+<input type="text" id="name" placeholder="Enter Name"><br><br>
+<input type="text" id="address" placeholder="Enter Address"><br><br>
+
+<select id="method">
+<option>UPI</option>
+<option>Card</option>
+<option>Cash on Delivery</option>
+</select><br><br>
+
+<button onclick="placeOrder()">Pay Now</button>
+</div>
+
+<!-- RECEIPT -->
+<div class="receipt hidden" id="receiptSection">
+<h2>🧾 Receipt</h2>
+<p id="orderDetails"></p>
+</div>
+
+</div>
+
+<script>
+let cart = [];
+let total = 0;
+
+function addToCart(name, price) {
+    cart.push({name, price});
+    total += price;
+    updateCart();
+}
+
+function updateCart() {
+    let list = document.getElementById("cartItems");
+    list.innerHTML = "";
+
+    cart.forEach(item => {
+        let li = document.createElement("li");
+        li.textContent = item.name + " - ₹" + item.price;
+        list.appendChild(li);
+    });
+
+    document.getElementById("total").textContent = total;
+}
+
+function showPayment() {
+    if(cart.length === 0){
+        alert("Cart is empty!");
+        return;
+    }
+    document.getElementById("paymentSection").classList.remove("hidden");
+}
+
+function placeOrder() {
+    let name = document.getElementById("name").value;
+    let address = document.getElementById("address").value;
+
+    if(name === "" || address === ""){
+        alert("Please fill all details!");
+        return;
+    }
+
+    document.getElementById("paymentSection").classList.add("hidden");
+    document.getElementById("receiptSection").classList.remove("hidden");
+
+    let items = cart.map(i => i.name).join(", ");
+
+    document.getElementById("orderDetails").innerHTML =
+        "Name: " + name + "<br>" +
+        "Items: " + items + "<br>" +
+        "Total Paid: ₹" + total + "<br>" +
+        "Status: Success ✅";
+
+    cart = [];
+    total = 0;
+    updateCart();
+}
+</script>
+
+</body>
+</html>

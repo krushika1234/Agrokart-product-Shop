@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Farming Tools in Agriculture</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+header {
+    background-color: #4CAF50;
+    color: white;
+    text-align: center;
+    padding: 2rem;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5rem;
+}
+
+header p {
+    font-size: 1.2rem;
+    margin: 0.5rem 0 0;
+}
+
+.tools {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1rem;
+    padding: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.tool-card {
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    text-align: center;
+    transition: transform 0.2s;
+}
+
+.tool-card:hover {
+    transform: translateY(-5px);
+}
+
+.tool-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.tool-card h2 {
+    margin: 1rem 0 0.5rem;
+    color: #4CAF50;
+}
+
+.tool-card p {
+    padding: 0 1rem;
+    margin-bottom: 1rem;
+}
+
+button {
+    padding: 0.75rem 1.5rem;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1rem;
+    margin-bottom: 1rem;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #45a049;
+}
+
+footer {
+    text-align: center;
+    padding: 1rem;
+    background-color: #333;
+    color: white;
+    margin-top: 2rem;
+}
+</style>
+    <header>
+        <h1>Farming Tools in Agriculture</h1>
+        <p>Essential tools to enhance productivity and efficiency in farming.</p>
+    </header>
+    <main>
+        <div class="tools">
+            <div class="tool-card">
+                <img src="https://images.pexels.com/photos/13017271/pexels-photo-13017271.jpeg" alt="Mini Tractor">
+                <h2>Tractor</h2>
+                <p>A powerful machine for plowing, tilling, and hauling. Ideal for large farms. ₹ 52,999.</p>
+          <form action="cart_add.php" method="POST">
+<input type="hidden" name="product_name" value="Tractor">
+<input type="hidden" name="price" value="52999">
+<button type="submit">Add to Cart</button>
+</form>
+            </div>
+            <div class="tool-card">
+                <img src="https://images.pexels.com/photos/19025094/pexels-photo-19025094.jpeg" alt="Plow">
+                <h2>Plow</h2>
+                <p>Used for breaking up soil and preparing fields for planting. Durable and efficient. ₹ 49,999.</p>
+                <form action="cart_add.php" method="POST">
+<input type="hidden" name="product_name" value="Plow">
+<input type="hidden" name="price" value="49999">
+<button type="submit">Add to Cart</button>
+</form>
+            </div>
+            <div class="tool-card">
+                <img src="https://images.pexels.com/photos/31231189/pexels-photo-31231189.jpeg" alt="Irrigation System">
+                <h2>Irrigation System</h2>
+                <p>Automated watering solutions to conserve water and ensure crop health. ₹ 10,500.</p>
+<form action="cart_add.php" method="POST">
+<input type="hidden" name="product_name" value="Irrigation System">
+<input type="hidden" name="price" value="10500">
+<button type="submit">Add to Cart</button>
+</form>
+            </div>
+            <div class="tool-card">
+                <img src="https://m.media-amazon.com/images/I/71tFDx0L6EL._AC_UF1000,1000_QL80_.jpg" alt="Seeder">
+                <h2>Seeder</h2>
+                <p>Precision tool for planting seeds evenly across fields. Increases yield. ₹6,500.</p>
+              <form action="cart_add.php" method="POST">
+<input type="hidden" name="product_name" value="Seeders">
+<input type="hidden" name="price" value="6500">
+<button type="submit">Add to Cart</button>
+</form>
+            </div>
+            <div class="tool-card">
+                <img src="https://images.pexels.com/photos/11400234/pexels-photo-11400234.jpeg" alt="Grass Cutter">
+                <h2>Harvester</h2>
+                <p>Combines for efficient grass harvesting. Time-saving for farmers. ₹ 7,000</p>
+             <form action="cart_add.php" method="POST">
+<input type="hidden" name="product_name" value="Harvester">
+<input type="hidden" name="price" value="7000">
+<button type="submit">Add to Cart</button>
+</form>
+            </div>
+            <div class="tool-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbZPC4ThWh6bwkEm5JWb3Lk3vIj-2GjzoXzA&s" alt="Sprayer">
+                <h2>Sprayer</h2>
+                <p>For applying pesticides and fertilizers safely and evenly. Portable options available. ₹ 2,849.</p>
+                <form action="cart_add.php" method="POST">
+<input type="hidden" name="product_name" value="Sprayer">
+<input type="hidden" name="price" value="2849">
+<button type="submit">Add to Cart</button>
+</form>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <p>&copy; 2023 Agro Products. All rights reserved.</p>
+    </footer>
+</body>
+</html>

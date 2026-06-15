@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fertilizers - Agro Products</title>
+</head>
+<body>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+header {
+    background-color: #4CAF50;
+    color: white;
+    text-align: center;
+    padding: 2rem;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5rem;
+}
+
+header p {
+    font-size: 1.2rem;
+    margin: 0.5rem 0 0;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1rem;
+    padding: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.product-card {
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    text-align: center;
+    transition: transform 0.2s;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+}
+
+.product-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.product-card h2 {
+    margin: 1rem 0 0.5rem;
+    color: #4CAF50;
+}
+
+.product-card p {
+    padding: 0 1rem;
+    margin-bottom: 1rem;
+}
+
+button {
+    padding: 0.75rem 1.5rem;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1rem;
+    margin-bottom: 1rem;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #45a049;
+}
+
+footer {
+    text-align: center;
+    padding: 1rem;
+    background-color: #333;
+    color: white;
+    margin-top: 2rem;
+}
+</style>
+    <header>
+        <h1>Fertilizers</h1>
+        <p>Boost your crop yields with our range of high-quality fertilizers.</p>
+    </header>
+    <main>
+        <div class="products">
+            <div class="product-card">
+                <img src="https://thegreenplanetsolutions.com/blog/wp-content/uploads/2025/10/istockphoto-1334243680-612x612-1.jpg" alt="Organic Compost">
+                <h2>Organic Compost</h2>
+                <p>Natural compost to enrich soil and promote healthy plant growth. ₹ 350 per bag (5kg).</p>
+                 <form action="cart_add.php" method="POST">
+<input type="hidden" name="product_name" value="Organic Compost">
+<input type="hidden" name="price" value="350">
+<button type="submit">Add to Cart</button>
+</form>
+            </div>
+            <div class="product-card">
+                <img src="https://5.imimg.com/data5/SELLER/Default/2023/12/372469437/MD/EM/XZ/28443619/npk-20-20-20-fertilizer.jpg" alt="Nitrogen Fertilizer">
+                <h2>Nitrogen Fertilizer</h2>
+                <p>Essential for leafy vegetables and grains. Fast-acting formula. ₹ 1,120 per bag (50kg).</p>
+                 <form action="cart_add.php" method="POST">
+<input type="hidden" name="product_name" value="Nitrogen Fertilizer">
+<input type="hidden" name="price" value="1120">
+<button type="submit">Add to Cart</button>
+</form>
+            </div>
+            <div class="product-card">
+                <img src="https://jaikisaan.online/pub/media/csipl/fertilizer/image/cache/355/tspmain.png" alt="Phosphorus Fertilizer">
+                <h2>Phosphorus Fertilizer</h2>
+                <p>Promotes root development and flowering in plants. ₹ 1,350 per bag (50kg).</p>
+                 <form action="cart_add.php" method="POST">
+<input type="hidden" name="product_name" value="Phosphorus Fertilizer">
+<input type="hidden" name="price" value="1350">
+<button type="submit">Add to Cart</button>
+</form>
+            </div>
+            <div class="product-card">
+                <img src="https://5.imimg.com/data5/SELLER/Default/2025/3/498160294/IM/EP/YD/243142326/img-20250325-wa0016.jpg" alt="Potassium Fertilizer">
+                <h2>Potassium Fertilizer</h2>
+                <p>Enhances fruit quality and disease resistance. ₹ 1,500 per bag (50kg).</p>
+             <form action="cart_add.php" method="POST">
+<input type="hidden" name="product_name" value="Potassium Fertilizer">
+<input type="hidden" name="price" value="1500">
+<button type="submit">Add to Cart</button>
+</form>
+            </div>
+            <div class="product-card">
+                <img src="https://5.imimg.com/data5/OK/RB/QI/SELLER-4871869/iffco-npk-12-32-16-1-5-complex-fertilisers-500x500.jpg" alt="NPK Fertilizer">
+                <h2>NPK Fertilizer</h2>
+                <p>Balanced mix of nitrogen, phosphorus, and potassium. ₹ 1,250 per bag (50kg).</p>
+                <form action="cart_add.php" method="POST">
+<input type="hidden" name="product_name" value="NPK Fertilizer">
+<input type="hidden" name="price" value="1250">
+<button type="submit">Add to Cart</button>
+</form>
+            </div>
+            <div class="product-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-Q3swuBTCh509oTShztfMathNrIceqpbNRA&s" alt="Vermicompost">
+                <h2>Vermicompost</h2>
+                <p>Worm-cast compost for sustainable farming. ₹ 300 per bag (5kg).</p>
+                 <form action="cart_add.php" method="POST">
+<input type="hidden" name="product_name" value="Vermicompost">
+<input type="hidden" name="price" value="300">
+<button type="submit">Add to Cart</button>
+</form>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <p>&copy; 2023 Agro Products. All rights reserved.</p>
+    </footer>
+</body>
+</html>

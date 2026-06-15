@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agro Products Categories</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+header {
+    background-color: #4CAF50;
+    color: white;
+    text-align: center;
+    padding: 2rem;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5rem;
+}
+
+header p {
+    font-size: 1.2rem;
+    margin: 0.5rem 0 0;
+}
+
+.categories {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1rem;
+    padding: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.category-card {
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    padding: 1.5rem;
+    text-align: center;
+    transition: transform 0.2s;
+}
+
+.category-card:hover {
+    transform: translateY(-5px);
+}
+
+.category-card h2 {
+    margin-top: 0;
+    color: #4CAF50;
+}
+
+footer {
+    text-align: center;
+    padding: 1rem;
+    background-color: #333;
+    color: white;
+    margin-top: 2rem;
+}
+</style>
+    <header>
+        <h1>Agro Products Categories</h1>
+        <p>Explore various categories of agricultural products.</p>
+    </header>
+    <main>
+        <div class="categories">
+            <div class="category-card">
+                <h2>Fruits</h2>
+                <p>Fresh and seasonal fruits like apples, bananas, and oranges.</p>
+            </div>
+            <div class="category-card">
+                <h2>Vegetables</h2>
+                <p>Healthy vegetables including carrots, tomatoes, and leafy greens.</p>
+            </div>
+            <div class="category-card">
+                <h2>Grains</h2>
+                <p>Staple grains such as rice, wheat, and corn.</p>
+            </div>
+            <div class="category-card">
+                <h2>Dairy</h2>
+                <p>Milk, cheese, and other dairy products from farms.</p>
+            </div>
+            <div class="category-card">
+                <h2>Spices</h2>
+                <p>Aromatic spices like pepper, turmeric, and cumin.</p>
+            </div>
+            <div class="category-card">
+                <h2>Nuts & Seeds</h2>
+                <p>Almonds, walnuts, and various seeds for nutrition.</p>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <p>&copy; 2023 Agro Products. All rights reserved.</p>
+    </footer>
+</body>
+</html>

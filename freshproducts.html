@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fresh Agro Products</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+header {
+    background-color: #4CAF50;
+    color: white;
+    text-align: center;
+    padding: 2rem;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5rem;
+}
+
+header p {
+    font-size: 1.2rem;
+    margin: 0.5rem 0 0;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1rem;
+    padding: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.product-card {
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    text-align: center;
+    transition: transform 0.2s;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+}
+
+.product-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.product-card h2 {
+    margin: 1rem 0 0.5rem;
+    color: #4CAF50;
+}
+
+.product-card p {
+    padding: 0 1rem;
+    margin-bottom: 1rem;
+}
+
+button {
+    padding: 0.75rem 1.5rem;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1rem;
+    margin-bottom: 1rem;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #45a049;
+}
+
+footer {
+    text-align: center;
+    padding: 1rem;
+    background-color: #333;
+    color: white;
+    margin-top: 2rem;
+}
+</style>
+    <header>
+        <h1>Fresh Agro Products</h1>
+        <p>Discover our selection of fresh, farm-fresh agricultural goods.</p>
+    </header>
+    <main>
+        <div class="products">
+            <div class="product-card">
+                <img src="https://images.pexels.com/photos/18510468/pexels-photo-18510468.jpeg" alt="Fresh Apples">
+                <h2>Fresh Apples</h2>
+                <p>Crisp, juicy apples picked at peak ripeness. ₹ 189 per kg.</p>
+                <form action="cart_add.php" method="POST">
+<input type="hidden" name="product_name" value="Fresh Apples">
+<input type="hidden" name="price" value="189">
+<button type="submit">Add to Cart</button>
+</form>
+            </div>
+            <div class="product-card">
+                <img src="https://images.pexels.com/photos/30558166/pexels-photo-30558166.jpeg" alt="Fresh Bananas">
+                <h2>Fresh Bananas</h2>
+                <p>Sweet and ripe bananas, perfect for snacking. ₹ 80 per dozen.</p>
+                 <form action="cart_add.php" method="POST">
+<input type="hidden" name="product_name" value="Fresh Bananass">
+<input type="hidden" name="price" value="80">
+<button type="submit">Add to Cart</button>
+</form>
+            </div>
+            <div class="product-card">
+                <img src="https://images.pexels.com/photos/34993618/pexels-photo-34993618.jpeg" alt="Fresh Carrots">
+                <h2>Fresh Carrots</h2>
+                <p>Organic carrots, crunchy and nutritious. ₹ 180 per kg.</p>
+          <form action="cart_add.php" method="POST">
+<input type="hidden" name="product_name" value="Fresh Carrots">
+<input type="hidden" name="price" value="180">
+<button type="submit">Add to Cart</button>
+</form>
+            </div>
+            <div class="product-card">
+                <img src="https://images.pexels.com/photos/1367242/pexels-photo-1367242.jpeg" alt="Fresh Tomatoes">
+                <h2>Fresh Tomatoes</h2>
+                <p>Vibrant, vine-ripened tomatoes for salads. ₹ 90 per kg.</p>
+                 <form action="cart_add.php" method="POST">
+<input type="hidden" name="product_name" value="Fresh Tomatoes">
+<input type="hidden" name="price" value="90">
+<button type="submit">Add to Cart</button>
+</form>
+            </div>
+            <div class="product-card">
+                <img src="https://images.pexels.com/photos/102123/pexels-photo-102123.jpeg" alt="Fresh Lettuce">
+                <h2>Fresh Lettuce</h2>
+                <p>Crisp lettuce leaves, ideal for fresh salads. ₹ 250 per kg.</p>
+         <form action="cart_add.php" method="POST">
+<input type="hidden" name="product_name" value="Fresh Lettuce">
+<input type="hidden" name="price" value="250">
+<button type="submit">Add to Cart</button>
+</form>
+            </div>
+            <div class="product-card">
+                <img src="https://images.pexels.com/photos/2912621/pexels-photo-2912621.jpeg" alt="Fresh Oranges">
+                <h2>Fresh Oranges</h2>
+                <p>Zesty oranges bursting with vitamin C. ₹ 200 per kg.</p>
+            <form action="cart_add.php" method="POST">
+<input type="hidden" name="product_name" value="Fresh Oranges">
+<input type="hidden" name="price" value="200">
+<button type="submit">Add to Cart</button>
+</form>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <p>&copy; 2023 Agro Products. All rights reserved.</p>
+    </footer>
+</body>
+</html>
